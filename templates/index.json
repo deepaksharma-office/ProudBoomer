@@ -3009,7 +3009,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>The 12-Week</p>",
+                "text": "<p>The 12-Week Joint Friendly Strength Plan</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3035,7 +3035,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>Strength Reset</p>",
+                "text": "",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3088,7 +3088,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore the program",
-                "link": "",
+                "link": "shopify://products/digital-product",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
@@ -3182,7 +3182,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>Joint-Friendly</p>",
+                "text": "<p>The Athyreotic Body: Living Strong After Thyroid Cancer and Total Thyroidectomy</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3208,7 +3208,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>Strength Plan</p>",
+                "text": "",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3234,7 +3234,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>A home program with chairs, resistance bands, and light dumbbells.</p>",
+                "text": "",
                 "width": "fit-content",
                 "max_width": "narrow",
                 "alignment": "left",
@@ -3261,7 +3261,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore the program",
-                "link": "",
+                "link": "shopify://products/digital-product-athyreotic",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
