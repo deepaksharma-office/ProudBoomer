@@ -135,7 +135,7 @@
               "name": "t:names.button",
               "settings": {
                 "label": "Explore non-fiction",
-                "link": "shopify://collections/all",
+                "link": "shopify://products/not-done-yet-strength-muscle-and-health-after-50",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button",
@@ -1751,7 +1751,7 @@
                   "name": "t:names.image",
                   "settings": {
                     "image": "{{ closest.product.featured_image }}",
-                    "link": "",
+                    "link": "shopify://collections/all",
                     "image_ratio": "adapt",
                     "width": "fill",
                     "custom_width": 100,
@@ -2077,7 +2077,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Meet J.C. DeSario",
-                "link": "",
+                "link": "shopify://pages/j-c-desario",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
@@ -2260,7 +2260,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore digital editions",
-                "link": "",
+                "link": "shopify://pages/digital-editions",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
@@ -2715,7 +2715,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Meet John",
-                "link": "",
+                "link": "shopify://pages/john-c-harris",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-unstyled",
