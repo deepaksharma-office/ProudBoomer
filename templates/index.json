@@ -94,7 +94,7 @@
           "type": "group",
           "name": "t:names.buttons",
           "settings": {
-            "content_direction": "row",
+            "content_direction": "column",
             "vertical_on_mobile": true,
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "center",
@@ -143,7 +143,7 @@
                 "custom_button_text": "#ffffff",
                 "custom_button_border": "#00263a",
                 "link_text_color": "",
-                "width": "fit-content",
+                "width": "custom",
                 "custom_width": 100,
                 "width_mobile": "custom",
                 "custom_width_mobile": 100
@@ -163,7 +163,7 @@
                 "custom_button_text": "#ffffff",
                 "custom_button_border": "#00263a",
                 "link_text_color": "",
-                "width": "fit-content",
+                "width": "custom",
                 "custom_width": 100,
                 "width_mobile": "custom",
                 "custom_width_mobile": 100
@@ -183,7 +183,7 @@
                 "custom_button_text": "#ffffff",
                 "custom_button_border": "#00263a",
                 "link_text_color": "",
-                "width": "fit-content",
+                "width": "custom",
                 "custom_width": 100,
                 "width_mobile": "custom",
                 "custom_width_mobile": 100
