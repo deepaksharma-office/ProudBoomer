@@ -150,6 +150,26 @@
               },
               "blocks": {}
             },
+            "hero_button_4P7nmx": {
+              "type": "hero-button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Explore fiction",
+                "link": "shopify://pages/fiction",
+                "open_in_new_tab": false,
+                "show_arrow": true,
+                "style_class": "button",
+                "custom_button_background": "#00263a",
+                "custom_button_text": "#ffffff",
+                "custom_button_border": "#00263a",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
             "secondary_Zm6hJx": {
               "type": "hero-button",
               "name": "t:names.button",
@@ -173,6 +193,7 @@
           },
           "block_order": [
             "primary_Vb3nKq",
+            "hero_button_4P7nmx",
             "secondary_Zm6hJx"
           ]
         }
