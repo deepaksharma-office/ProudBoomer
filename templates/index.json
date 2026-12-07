@@ -1772,7 +1772,7 @@
                   "name": "t:names.image",
                   "settings": {
                     "image": "{{ closest.product.featured_image }}",
-                    "link": "shopify://collections/all",
+                    "link": "{{ closest.product.url }}",
                     "image_ratio": "adapt",
                     "width": "fill",
                     "custom_width": 100,
