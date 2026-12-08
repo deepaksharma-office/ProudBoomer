@@ -1948,7 +1948,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore digital editions",
-                "link": "shopify://pages/digital-editions",
+                "link": "shopify://collections/digital-downloads",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
