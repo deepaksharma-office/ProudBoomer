@@ -679,7 +679,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Meet John →</p>",
+                    "text": "<p><a href=\"/pages/john-c-harris\" target=\"_blank\" title=\"John C Harris\">Meet John →</a></p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
