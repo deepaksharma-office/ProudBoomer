@@ -2978,7 +2978,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore the program",
-                "link": "shopify://products/digital-product",
+                "link": "shopify://products/12-week-joint-friendly-strength-plan",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
@@ -3151,7 +3151,7 @@
               "name": "t:options.custom",
               "settings": {
                 "label": "Explore the program",
-                "link": "shopify://products/digital-product-athyreotic",
+                "link": "shopify://products/the-athyreotic-body",
                 "open_in_new_tab": false,
                 "show_arrow": true,
                 "style_class": "button-custom",
