@@ -206,9 +206,9 @@
       ],
       "name": "t:names.hero",
       "settings": {
-        "image_1": "shopify://shop_images/Rectangle_62e3c5c5-998e-40d2-b309-df31f2a52e57.png",
-        "image_2": "shopify://shop_images/Rectangle_fb7ac8bf-2ac3-4e3d-8189-ff7ff4a82354.png",
-        "image_3": "shopify://shop_images/You-Are-Going-to-Die-Front-Cover-High-Res.png",
+        "image_1": "shopify://shop_images/DIGITAL_BOOK_COVER.jpg",
+        "image_2": "shopify://shop_images/You-Are-Going-to-Die-Front-Cover-High-Res.png",
+        "image_3": "shopify://shop_images/Rectangle_62e3c5c5-998e-40d2-b309-df31f2a52e57.png",
         "enable_animation": true,
         "circle_color": "#eadcb4",
         "background_color": "#f6f0e4",
